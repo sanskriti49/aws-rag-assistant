@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+env/
+
+# Vector database (may be large, or can be regenerated)
+db/
+
+# Data files (if they contain sensitive or large content)
+data/
+
+# IDE
+.vscode/
+.idea/
